@@ -1,0 +1,3 @@
+# Nmap 7.94SVN scan initiated Mon Apr 20 16:13:29 2026 as: nmap -sU -Pn --top-ports 100 --min-rate 500 -T4 -oN udp_top100.txt 216.24.57.1
+Failed to convert source address to presentation format!?!  Error: Address family not supported by protocol
+QUITTING!

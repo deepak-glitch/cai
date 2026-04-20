@@ -1,0 +1,9 @@
+# Nmap 7.94SVN scan initiated Mon Apr 20 16:10:12 2026 as: nmap -sT -Pn -p- --min-rate 2000 -T4 -oN full_tcp_allports.txt 216.24.57.1
+Nmap scan report for 216.24.57.1
+Host is up (0.00029s latency).
+Not shown: 65533 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+# Nmap done at Mon Apr 20 16:11:18 2026 -- 1 IP address (1 host up) scanned in 65.99 seconds

@@ -1,0 +1,86 @@
+# Nmap 7.94SVN scan initiated Mon Apr 20 16:13:47 2026 as: nmap -sT -Pn --script=default,http-enum,http-methods,http-headers,http-security-headers,ssl-cert,ssl-enum-ciphers,http-title,http-robots.txt -p 80,443 -oN scripts_deep.txt 216.24.57.1
+Nmap scan report for 216.24.57.1
+Host is up (0.00060s latency).
+
+PORT    STATE SERVICE
+80/tcp  open  http
+| http-security-headers: 
+|   Strict_Transport_Security: 
+|     HSTS not configured in HTTPS Server
+|   X_Frame_Options: 
+|     Header: X-Frame-Options: SAMEORIGIN
+|     Description: The browser must not display this content in any frame from a page of different origin than the content itself.
+|   Cache_Control: 
+|     Header: Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+|   Expires: 
+|_    Header: Expires: Thu, 01 Jan 1970 00:00:01 GMT
+|_ssl-date: TLS randomness does not represent time
+|_http-title: Site doesn't have a title (text/plain; charset=UTF-8).
+| ssl-enum-ciphers: 
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     compressors: 
+|       NULL
+|     cipher preference: client
+|   TLSv1.3: 
+|     ciphers: 
+|       TLS_AKE_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_AKE_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     cipher preference: client
+|_  least strength: A
+| http-headers: 
+|   date: Mon, 20 Apr 2026 16:13:49 GMT
+|   content-type: text/plain; charset=UTF-8
+|   content-length: 16
+|   cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+|   expires: Thu, 01 Jan 1970 00:00:01 GMT
+|   referrer-policy: same-origin
+|   x-frame-options: SAMEORIGIN
+|   server: cloudflare
+|   cf-ray: 9ef570411a31e417-ORD
+|   connection: close
+|   
+|_  (Request type: GET)
+| ssl-cert: Subject: commonName=default.domain
+| Subject Alternative Name: DNS:default.domain
+| Not valid before: 2026-04-18T17:13:47
+|_Not valid after:  2026-05-18T17:13:46
+443/tcp open  https
+| http-security-headers: 
+|   Strict_Transport_Security: 
+|_    HSTS not configured in HTTPS Server
+| ssl-enum-ciphers: 
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     compressors: 
+|       NULL
+|     cipher preference: client
+|   TLSv1.3: 
+|     ciphers: 
+|       TLS_AKE_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_AKE_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     cipher preference: client
+|_  least strength: A
+|_http-title: Site doesn't have a title (text/plain).
+| ssl-cert: Subject: commonName=default.domain
+| Subject Alternative Name: DNS:default.domain
+| Not valid before: 2026-04-18T17:13:47
+|_Not valid after:  2026-05-18T17:13:46
+| http-headers: 
+|   content-length: 317
+|   content-type: text/plain
+|   date: Mon, 20 Apr 2026 16:13:48 GMT
+|   connection: close
+|   
+|_  (Request type: GET)
+|_ssl-date: TLS randomness does not represent time
+
+# Nmap done at Mon Apr 20 16:19:17 2026 -- 1 IP address (1 host up) scanned in 330.06 seconds

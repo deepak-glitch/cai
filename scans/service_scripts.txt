@@ -1,0 +1,231 @@
+# Nmap 7.94SVN scan initiated Mon Apr 20 16:11:23 2026 as: nmap -sT -Pn -sV -sC -p 80,443 -oN service_scripts.txt 216.24.57.1
+Nmap scan report for 216.24.57.1
+Host is up (0.00062s latency).
+
+PORT    STATE SERVICE   VERSION
+80/tcp  open  ssl/http
+| fingerprint-strings: 
+|   DNSStatusRequestTCP: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:12 GMT
+|     connection: close
+|     Request
+|   DNSVersionBindReqTCP: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:11 GMT
+|     connection: close
+|     Request
+|   GetRequest: 
+|     HTTP/1.1 426 Upgrade Required
+|     content-length: 16
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:03 GMT
+|     connection: close
+|     Upgrade Required
+|   HTTPOptions: 
+|     HTTP/1.1 426 Upgrade Required
+|     content-length: 16
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:04 GMT
+|     connection: close
+|     Upgrade Required
+|   Help: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:13 GMT
+|     connection: close
+|     Request
+|   Kerberos: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:17 GMT
+|     connection: close
+|     Request
+|   RTSPRequest: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:05 GMT
+|     connection: close
+|     Request
+|   SSLSessionReq: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:14 GMT
+|     connection: close
+|     Request
+|   TLSSessionReq: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:16 GMT
+|     connection: close
+|     Request
+|   TerminalServerCookie: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:12:15 GMT
+|     connection: close
+|_    Request
+| ssl-cert: Subject: commonName=default.domain
+| Subject Alternative Name: DNS:default.domain
+| Not valid before: 2026-04-18T17:13:47
+|_Not valid after:  2026-05-18T17:13:46
+|_http-title: Site doesn't have a title (text/plain).
+|_ssl-date: TLS randomness does not represent time
+443/tcp open  ssl/https
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=default.domain
+| Subject Alternative Name: DNS:default.domain
+| Not valid before: 2026-04-18T17:13:47
+|_Not valid after:  2026-05-18T17:13:46
+| fingerprint-strings: 
+|   DNSStatusRequestTCP: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:52 GMT
+|     connection: close
+|     Request
+|   DNSVersionBindReqTCP: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:51 GMT
+|     connection: close
+|     Request
+|   FourOhFourRequest: 
+|     HTTP/1.1 426 Upgrade Required
+|     content-length: 16
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:38 GMT
+|     connection: close
+|     Upgrade Required
+|   GetRequest: 
+|     HTTP/1.1 426 Upgrade Required
+|     content-length: 16
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:36 GMT
+|     connection: close
+|     Upgrade Required
+|   HTTPOptions: 
+|     HTTP/1.1 426 Upgrade Required
+|     content-length: 16
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:37 GMT
+|     connection: close
+|     Upgrade Required
+|   Help: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:53 GMT
+|     connection: close
+|     Request
+|   RTSPRequest: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:45 GMT
+|     connection: close
+|     Request
+|   SSLSessionReq: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:54 GMT
+|     connection: close
+|     Request
+|   TerminalServerCookie: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:55 GMT
+|     connection: close
+|     Request
+|   tor-versions: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 11
+|     content-type: text/plain
+|     date: Mon, 20 Apr 2026 16:11:39 GMT
+|     connection: close
+|_    Request
+|_http-title: Site doesn't have a title (text/plain).
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.94SVN%T=SSL%I=7%D=4/20%Time=69E65054%P=x86_64-pc-linux-g
+SF:nu%r(GetRequest,97,"HTTP/1\.1\x20426\x20Upgrade\x20Required\r\ncontent-
+SF:length:\x2016\r\ncontent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20
+SF:Apr\x202026\x2016:12:03\x20GMT\r\nconnection:\x20close\r\n\r\nUpgrade\x
+SF:20Required")%r(HTTPOptions,97,"HTTP/1\.1\x20426\x20Upgrade\x20Required\
+SF:r\ncontent-length:\x2016\r\ncontent-type:\x20text/plain\r\ndate:\x20Mon
+SF:,\x2020\x20Apr\x202026\x2016:12:04\x20GMT\r\nconnection:\x20close\r\n\r
+SF:\nUpgrade\x20Required")%r(RTSPRequest,8D,"HTTP/1\.1\x20400\x20Bad\x20Re
+SF:quest\r\ncontent-length:\x2011\r\ncontent-type:\x20text/plain\r\ndate:\
+SF:x20Mon,\x2020\x20Apr\x202026\x2016:12:05\x20GMT\r\nconnection:\x20close
+SF:\r\n\r\nBad\x20Request")%r(DNSVersionBindReqTCP,8D,"HTTP/1\.1\x20400\x2
+SF:0Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20text/plain
+SF:\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:11\x20GMT\r\nconnection
+SF::\x20close\r\n\r\nBad\x20Request")%r(DNSStatusRequestTCP,8D,"HTTP/1\.1\
+SF:x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20t
+SF:ext/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:12\x20GMT\r\nc
+SF:onnection:\x20close\r\n\r\nBad\x20Request")%r(Help,8D,"HTTP/1\.1\x20400
+SF:\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20text/pl
+SF:ain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:13\x20GMT\r\nconnect
+SF:ion:\x20close\r\n\r\nBad\x20Request")%r(SSLSessionReq,8D,"HTTP/1\.1\x20
+SF:400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20text
+SF:/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:14\x20GMT\r\nconn
+SF:ection:\x20close\r\n\r\nBad\x20Request")%r(TerminalServerCookie,8D,"HTT
+SF:P/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-typ
+SF:e:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:15\x20G
+SF:MT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(TLSSessionReq,8D,"
+SF:HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-
+SF:type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:16\x
+SF:20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(Kerberos,8D,"HT
+SF:TP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-ty
+SF:pe:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:12:17\x20
+SF:GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.94SVN%T=SSL%I=7%D=4/20%Time=69E65039%P=x86_64-pc-linux-
+SF:gnu%r(GetRequest,97,"HTTP/1\.1\x20426\x20Upgrade\x20Required\r\ncontent
+SF:-length:\x2016\r\ncontent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x2
+SF:0Apr\x202026\x2016:11:36\x20GMT\r\nconnection:\x20close\r\n\r\nUpgrade\
+SF:x20Required")%r(HTTPOptions,97,"HTTP/1\.1\x20426\x20Upgrade\x20Required
+SF:\r\ncontent-length:\x2016\r\ncontent-type:\x20text/plain\r\ndate:\x20Mo
+SF:n,\x2020\x20Apr\x202026\x2016:11:37\x20GMT\r\nconnection:\x20close\r\n\
+SF:r\nUpgrade\x20Required")%r(FourOhFourRequest,97,"HTTP/1\.1\x20426\x20Up
+SF:grade\x20Required\r\ncontent-length:\x2016\r\ncontent-type:\x20text/pla
+SF:in\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:11:38\x20GMT\r\nconnecti
+SF:on:\x20close\r\n\r\nUpgrade\x20Required")%r(tor-versions,8D,"HTTP/1\.1\
+SF:x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20t
+SF:ext/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:11:39\x20GMT\r\nc
+SF:onnection:\x20close\r\n\r\nBad\x20Request")%r(RTSPRequest,8D,"HTTP/1\.1
+SF:\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent-type:\x20
+SF:text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:11:45\x20GMT\r\n
+SF:connection:\x20close\r\n\r\nBad\x20Request")%r(DNSVersionBindReqTCP,8D,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncontent
+SF:-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:11:51\
+SF:x20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(DNSStatusReque
+SF:stTCP,8D,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r
+SF:\ncontent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x20
+SF:16:11:52\x20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(Help,
+SF:8D,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\ncont
+SF:ent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:11:
+SF:53\x20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(SSLSessionR
+SF:eq,8D,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\x2011\r\nc
+SF:ontent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202026\x2016:
+SF:11:54\x20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request")%r(Terminal
+SF:ServerCookie,8D,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-length:\
+SF:x2011\r\ncontent-type:\x20text/plain\r\ndate:\x20Mon,\x2020\x20Apr\x202
+SF:026\x2016:11:55\x20GMT\r\nconnection:\x20close\r\n\r\nBad\x20Request");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Apr 20 16:13:10 2026 -- 1 IP address (1 host up) scanned in 107.06 seconds
